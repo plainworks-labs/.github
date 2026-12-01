@@ -1,6 +1,6 @@
 # Plainworks Labs
 
-Independent studio building **privacy-first, client-side web tools**. Based in Nicaragua.
+Personal project building **privacy-first, client-side web tools**. Solo developer.
 
 ## Minifyr — live product
 
@@ -21,7 +21,7 @@ MoneyAlloy — calculators for freelancers and small businesses. Not yet launche
 
 ## About
 
-Founded by Alvaro Antonio. I also build Python scrapers and n8n automations for e-commerce price/stock data, with clean CSV, Google Sheets and Excel outputs.
+Solo developer building privacy-first web tools and Python data automation. I also build scrapers and n8n workflows for e-commerce price/stock data, with clean CSV, Google Sheets and Excel outputs.
 
 ## Contact
 
