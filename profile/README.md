@@ -2,7 +2,7 @@
 
 Personal project building **privacy-first, client-side web tools**. Solo developer.
 
-## Minifyr — live product
+## Minifyr — live product (since Nov 2026)
 
 [minifyr.com](https://minifyr.com)
 
